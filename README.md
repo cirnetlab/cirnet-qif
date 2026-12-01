@@ -53,4 +53,4 @@ sh$ diff canonical-input.qif canonical-output.qif
 
 ## License
 
-The code is licensed under the LicenseRef-CIRNETLAB-Proprietary-1.0. The logo and brand assets fall under the scope of LicenseRef-CIRNETLAB-Proprietary-1.0. See [assets/LICENSE.md](https://github.com/cirnetlab/cirnet-tcq-protocol/blob/master/LICENSE) for the full usage policy and details.
+The code is licensed under the LicenseRef-CIRNETLAB-Proprietary-1.0. The logo and brand assets fall under the scope of LicenseRef-CIRNETLAB-Proprietary-1.0. See [assets/LICENSE.md](https://github.com/cirnetlab/cirnet-qif/blob/main/LICENSE) for the full usage policy and details.
