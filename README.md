@@ -50,3 +50,7 @@ sh$ grep -v ^# source.qif > canonical-input.qif
 sh$ sort-qif.pl --strip-comments result.qif > canonical-output.qif
 sh$ diff canonical-input.qif canonical-output.qif
 ```
+
+## License
+
+The code is licensed under the LicenseRef-CIRNETLAB-Proprietary-1.0. The logo and brand assets fall under the scope of LicenseRef-CIRNETLAB-Proprietary-1.0. See [assets/LICENSE.md](https://github.com/cirnetlab/cirnet-tcq-protocol/blob/master/LICENSE) for the full usage policy and details.
